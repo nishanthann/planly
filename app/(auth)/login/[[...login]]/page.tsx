@@ -214,8 +214,8 @@ export default function LoginPage() {
                         routing="path"
                         path="/login"
                         signUpUrl="/register"
-                        redirectUrl="/dashboard"
-                        forceRedirectUrl="/dashboard"
+                        redirectUrl="/events"
+                        forceRedirectUrl="/events"
                       />
                     </div>
 
